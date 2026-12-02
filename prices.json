@@ -1,6 +1,6 @@
 {
   "soja": 580000,
-  "dolar": 1640,
+  "dolar": 1645,
   "fecha": "2026-12-02",
   "fuentes": {
     "soja": "https://api.bcr.com.ar/gix/v1.0/PreciosCamara (Cámara Arbitral BCR, serie diaria) · fallback: scrape pizarra",
@@ -1815,7 +1815,7 @@
     {
       "fecha": "2026-12-02",
       "soja": 580000,
-      "dolar": 1640
+      "dolar": 1645
     }
   ]
 }
