@@ -1,17 +1,12 @@
 {
   "soja": 575000,
   "dolar": 1645,
-  "fecha": "2026-12-03",
+  "fecha": "2026-12-04",
   "fuentes": {
     "soja": "https://api.bcr.com.ar/gix/v1.0/PreciosCamara (Cámara Arbitral BCR, serie diaria) · fallback: scrape pizarra",
     "dolar": "https://dolarapi.com/v1/dolares/oficial (Dólar Oficial BCRA) · historia: ArgentinaDatos"
   },
   "history": [
-    {
-      "fecha": "2025-10-29",
-      "soja": 481000,
-      "dolar": 1460
-    },
     {
       "fecha": "2025-10-30",
       "soja": 475000,
@@ -1814,6 +1809,11 @@
     },
     {
       "fecha": "2026-12-03",
+      "soja": 575000,
+      "dolar": 1645
+    },
+    {
+      "fecha": "2026-12-04",
       "soja": 575000,
       "dolar": 1645
     }
